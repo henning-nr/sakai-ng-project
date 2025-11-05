@@ -1,0 +1,11 @@
+{
+    "alunos" :[
+        {
+            "id": 1,
+            "name": "Mario Mouto",
+            "gender" :"masculino",
+            "age" :"masculino",
+            "course" :"ADS"
+        }
+    ]
+}
